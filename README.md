@@ -4,7 +4,7 @@
 
 ## 📌 Project Overview
 
-The Intelligent Automated Barricade System is a smart crowd-management solution designed to improve crowd monitoring and movement control during large public events such as Kumbh Mela.
+The Intelligent Automated Barricade System is a smart crowd-management solution designed to improve crowd monitoring and movement control during large public events.
 
 The system uses computer vision to estimate crowd density, monitor occupancy and control motorized barricades to manage crowd movement more efficiently.
 
